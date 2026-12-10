@@ -375,6 +375,8 @@
 
 ## 沙盒游戏
 
+- **[Metacube](https://metacube.games)** - 免费 MIT 开源大型多人 3D 体素浏览器 MMO，玩家共同探索并挖掘 1677 万方块的共享世界（C++20/WASM + React Three Fiber + Go，支持 Docker 自托管）。 [[source]](https://github.com/metacube-games/metacube.games)
+
 - **Minosoft** - 用 Kotlin（和 Java）从零编写的开源 Minecraft 客户端。 [[source]](https://github.com/bixilon/minosoft) [[source]](https://gitlab.bixilon.de/bixilon/minosoft)
 
 ## 飞行射击游戏
