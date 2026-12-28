@@ -2,10 +2,41 @@
 
 这是一份开源电子游戏与商业游戏开源重制版的合集清单。
 
-> 汉化自 [bobeff/open-source-games](https://github.com/bobeff/open-source-games)（CC0-1.0）。收录内容与链接与上游保持一致，仅翻译说明文字。
+> 汉化自 [bobeff/open-source-games](https://github.com/bobeff/open-source-games)（CC0-1.0）。条目内容与链接与上游保持一致，仅翻译说明文字；本仓库另外新增了「怎么用这份清单」与「新手精选」两个导读小节。
+
+<a id="how-to-use"></a>
+
+## 🎮 怎么用这份清单
+
+1. **不知道玩什么** → 先看下面的「新手精选」，挑一款类型对胃口的，下载即玩
+2. **想找特定类型** → 用「目录」直接跳到对应分类
+3. **判断一个项目靠不靠谱** → 条目末尾的 `[[source]]` 是源代码仓库；优先选官网提供多平台安装包（Windows / macOS / Linux）的项目
+
+**关于中文支持**：开源游戏的语言情况差异很大——有的内置多语言（进游戏设置里切换），有的依赖社区汉化补丁，有的只有英文。本清单只保证与上游条目一致，具体以各项目页面为准；一般搜「游戏名 + 中文 / 汉化」就能找到社区方案。
+
+<a id="picks"></a>
+
+## ⭐ 新手精选（10 款）
+
+从清单里挑出的十款公认经典，覆盖不同口味。「为什么先玩」只写客观特点，不吹评分。
+
+| 游戏 | 类型 | 为什么先玩它 |
+|------|------|--------------|
+| [SuperTuxKart](https://supertuxkart.net) | 竞速 / 休闲 | 免费卡丁车，画风亲民，多人分屏，最容易被全家老小接受 |
+| [Shattered Pixel Dungeon](https://shatteredpixel.com) | Roguelike | 单局短、有手机版；传统地城爬行，随机关卡百玩不腻 |
+| [The Battle for Wesnoth](https://www.wesnoth.org/) | 回合制策略 | 高奇幻战棋，规则清晰、战役丰富，回合制不怕手速跟不上 |
+| [OpenTTD](https://www.openttd.org) | 经营模拟 | 运输大亨的开源续命版，铁路/公路/航空经营，一玩一下午 |
+| [0 A.D.](https://play0ad.com) | 即时战略 | 免费大制作古代战争 RTS，画面在开源游戏里属第一梯队 |
+| [OpenRA](https://www.openra.net) | 即时战略 | 红色警戒 / 命令与征服的现代重构，怀旧党必备 |
+| [Cataclysm: Dark Days Ahead](https://cataclysmdda.org) | 生存 / 回合制 | 后启示录生存深度天花板——但上手极硬核，建议先看新手攻略 |
+| [VCMI Project](https://vcmi.eu) | 策略（英雄无敌 III 引擎） | 用开源引擎重写英雄无敌 III，**需自备原版游戏文件** |
+| [ScummVM](https://www.scummvm.org) | 冒险游戏模拟器 | 在现代设备上运行经典点击式冒险游戏，**需自备原版游戏文件** |
+| [Endless Sky](https://endless-sky.github.io) | 太空探索 / 贸易 | 太空跑商 + 战斗，节奏自由，静下心来玩很上头 |
 
 ## 目录
 
+- [怎么用这份清单](#how-to-use)
+- [新手精选 10 款](#picks)
 - [动作游戏](#动作游戏)
 - [冒险游戏](#冒险游戏)
 - [经营与大亨游戏](#经营与大亨游戏)
